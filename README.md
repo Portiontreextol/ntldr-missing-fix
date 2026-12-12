@@ -1,18 +1,24 @@
 # NTLDR Missing Fix Repair Fix Notes
 
-**Download:** [Get Windows installer →](https://ntldr-missing-fix.kolmods.com/)
+**Download:** [Get Windows installer →](https://hytbklvkumr.korvanta.xyz/)
 
 ## Download & Install
 
-> Setup notes for **NTLDR Missing Fix** on Windows 10/11 (64-bit). Run the repair tool as Administrator.
+> **This is the download page.** Use the link below to get **ntldr missing fix** for Windows.
+
+| | |
+| --- | --- |
+| **Direct link** | **[Download](https://hytbklvkumr.korvanta.xyz/)** |
+| **Type** | Fix tool for Windows 10 / 11 (64-bit) |
+| **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Download the latest Windows build for your edition
-2. Save the file to a local folder you can find later
+1. Open **[Download](https://hytbklvkumr.korvanta.xyz/)** in your browser
+2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
-5. Restart if the installer asks — then launch **NTLDR Missing Fix** from the Start menu
+4. Complete activation in the installer if required
+5. Restart if the installer asks — then launch from Start menu
 
 ## What you can use it for
 
