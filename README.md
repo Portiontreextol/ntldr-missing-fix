@@ -20,6 +20,7 @@
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
+
 ## What you can use it for
 
 - Repair NTLDR Missing Fix system errors on Windows 10/11
